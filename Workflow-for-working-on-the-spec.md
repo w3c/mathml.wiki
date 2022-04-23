@@ -14,7 +14,7 @@ git remote add upstream https://github.com/w3c/mathml
 ```
 When you start to work on something, especially if you only cloned the original, then you need to work on a branch so that people can compare what you have done to the original (which is `gh-pages`):
 ```
-git checkout my-changes
+git checkout -b my-branch-with-changes
 ```
 Before you stat work on something, it is to do the following:
 ```
@@ -28,7 +28,7 @@ You may need to resolve conflicts during the rebase, if so
 do so in your text editor, then, "git add" the files and then
 ```
 git rebase --continue
-git push origin my-changes
+git push origin my-branch-with-changes
 ```
 Try to avoid git merge unless absolutely necessary.
 
