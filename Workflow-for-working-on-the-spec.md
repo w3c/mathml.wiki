@@ -22,10 +22,10 @@ git fetch upstream --all
 git rebase upstream/gh-pages
 ```
 This will get you in sync with the main and minimizes conflicts down the line.
-It is also useful to do this before you push your changes back so you can resolve them locally.
+It is even more useful to do this rebase **immediately before** you push your changes back to github - which ensures the smallest necessary difference will show in the Pull Request interface.
 
 You may need to resolve conflicts during the rebase, if so
-do so in your text editor, then, "git add" the files and then
+do so in your text editor, then, `git add` the files and then
 ```
 git rebase --continue
 git push origin my-branch-with-changes
