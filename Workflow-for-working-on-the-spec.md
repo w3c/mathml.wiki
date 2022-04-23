@@ -16,12 +16,12 @@ When you start to work on something, especially if you only cloned the original,
 ```
 git checkout -b my-branch-with-changes
 ```
-Before you stat work on something, it is to do the following:
+Before you start work on something, it is best to do the following:
 ```
 git fetch upstream --all
 git rebase upstream/gh-pages
 ```
-This will get you in sync with the main and minimizes conflicts down the line.
+This will get you in sync with the upstream version and minimizes conflicts down the line.
 It is even more useful to do this rebase **immediately before** you push your changes back to github - which ensures the smallest necessary difference will show in the Pull Request interface.
 
 You may need to resolve conflicts during the rebase, if so
@@ -33,7 +33,7 @@ git push origin my-branch-with-changes
 Try to avoid git merge unless absolutely necessary.
 
 ## Working and viewing the spec locally
-The MathML 4 draft is marked up using respec markup, so the sources is "almost HTML" (also as a convenience the sources are also well formed XML, although respec does not require that) The respec JavaScript processes the "live" sources giving the HTML rendering as seen at github pages. To find out what is available, see [the respec manual](https://respec.org/docs/).
+The MathML 4 draft is marked up using respec markup, so the sources are "almost HTML" (also as a convenience the sources are also well formed XML, although respec does not require that) The respec JavaScript processes the "live" sources giving the HTML rendering as seen at github pages. To find out what is available, see [the respec manual](https://respec.org/docs/).
 
 While editing it helps to have a local webserver. On windows you can use the built-in IIS server (which may be enabled from the start menu) and in general apache or any other server may be used. If you have python a simple webserver is available. From the mathml directory, run
 ```
