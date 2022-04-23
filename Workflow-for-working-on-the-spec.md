@@ -42,3 +42,9 @@ python -m http.server 8080
 Then view the draft at `http://localhost:8080/index.html` in your browser. Because there is MathML in the draft, using Firefox or turning on Chrome/Edge's MathML rendering is advised. To turn on rendering in Chrome/Edge:
 `chrome://flags/#enable-experimental-web-platform-features` or `edge://flags/#enable-experimental-web-platform-features` and click on the button to enable the features.
 
+## Working on the MathML notes
+Working on the notes is similar to the above. The repository is at `https://github.com/w3c/mathml-docs` and the notes in particular are found in there at (surprise) `notes-on-mathml`.
+
+Currently, working on the notes is very informal and PRs are not necessary.
+
+The notes are in markdown and allow TeX for math.
