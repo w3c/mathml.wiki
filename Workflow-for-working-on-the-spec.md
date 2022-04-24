@@ -97,8 +97,21 @@ While editing it helps to have a local webserver. On windows you can use the bui
 ```
 python -m http.server 8080
 ```
-Then view the draft at `http://localhost:8080/index.html` in your browser. Because there is MathML in the draft, using Firefox or turning on Chrome/Edge's MathML rendering is advised. To turn on rendering in Chrome/Edge:
-`chrome://flags/#enable-experimental-web-platform-features` or `edge://flags/#enable-experimental-web-platform-features` and click on the button to enable the features.
+Then view the draft at `http://localhost:8080/index.html` in your browser.
+
+If you want to use IIS and it isn't already installed/running:
+1. Open your control panel, click on "Programs" (might be "Programs and Features" and then under "Programs and Features", click on "Turn Windows Features on and off"
+2. In the new dialog, find "Internet Information Services" and click on it to enable it. Click "Ok" and wait while it is installed.
+3. Type `IIS` in your command bar and click on `Internet Information Services`
+4. In the app, click on "Directory Browsing" then "Advanced Settings" on the right.
+5. Change `Physical Path` in the resulting dialog. Probably `%SystemDrive%` is good, but you can make it the location of your MathML repo to save typing
+6. Open a webrowser to `localhost/...` where `...` is the path relative to the value you just set to `index.html` in your repo.
+
+Because there is MathML in the draft, using Firefox or turning on Chrome/Edge's MathML rendering is advised. To turn on rendering:
+* in Chrome: `chrome://flags/#enable-experimental-web-platform-features`
+* in Edge: `edge://flags/#enable-experimental-web-platform-features`
+
+Click on the button to enable the features.
 
 ## Working on the MathML notes
 Working on the notes is similar to the above. The repository is at `https://github.com/w3c/mathml-docs` and the notes in particular are found in there at (surprise) `notes-on-mathml`.
