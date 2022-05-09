@@ -11,7 +11,7 @@ or fork the repo:
 ### Workflow using a clone of w3c/mathml
 
 
-When you start to work on something, then you need to work on a branch so that people can compare what you have done to the original (which is `gh-pages`):
+When you start to work on something, then you need to work on a branch so that people can compare what you have done to the original (which is `main`):
 
 
 Before you start work on something, it is best to do the following:
@@ -32,7 +32,7 @@ It is even more useful to rebase **immediately before** you push your changes ba
 
 ```
 git pull
-git rebase gh-pages
+git rebase main
 ```
 
 
@@ -64,10 +64,10 @@ After forking, you probably should link your copy to the original ("upstream"):
 ```
 git remote add upstream https://github.com/w3c/mathml
 ```
-When you start to work on something, then you need to work on a branch so that people can compare what you have done to the original (which is `gh-pages`):
+When you start to work on something, then you need to work on a branch so that people can compare what you have done to the original (which is `main`):
 
 
-You can either use the existing gh-pages branch, or generate a new branch as described above for a clone. If so you may want to use the **pages** tab in the settings menu of your fork to set GitHub Pages to use your branch as the source for GihUb Pages.
+You can either use the existing main branch, or generate a new branch as described above for a clone. If so you may want to use the **pages** tab in the settings menu of your fork to set GitHub Pages to use your branch as the source for GihUb Pages.
 
 ```
 git checkout -b my-branch-with-changes
@@ -75,7 +75,7 @@ git checkout -b my-branch-with-changes
 Before you start work on something, it is best to do the following:
 ```
 git fetch upstream --all
-git rebase upstream/gh-pages
+git rebase upstream/main
 ```
 This will get you in sync with the upstream version and minimizes conflicts down the line.
 It is even more useful to do this rebase **immediately before** you push your changes back to github - which ensures the smallest necessary difference will show in the Pull Request interface.
